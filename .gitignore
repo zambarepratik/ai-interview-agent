@@ -1,0 +1,11 @@
+client/node_modules/
+client/dist/
+client/build/
+server/venv/
+server/env/
+server/__pycache__/
+*.pyc
+.env
+client/.env
+server/.env
+.DS_Store
